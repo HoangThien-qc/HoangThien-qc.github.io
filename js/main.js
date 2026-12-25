@@ -221,6 +221,16 @@
     setInterval(function () { if (speed > 1.02) requestTick(); }, 120);
   }
 
+  /* ---------- Nút lên đầu trang ---------- */
+  $$('.footer__top').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      e.preventDefault();
+      var still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      window.scrollTo({ top: 0, behavior: still ? 'auto' : 'smooth' });
+      var logo = $('.topbar a'); if (logo) logo.focus({ preventScroll: true });
+    });
+  });
+
   /* ---------- Lightbox ---------- */
   var lb = $('.lightbox'), lbImg = $('img', lb), lbScroll = $('.lightbox__scroll', lb);
   function bindLightbox(b) {

@@ -575,29 +575,33 @@ html.lb-open, html.lb-open body { overflow: hidden; }
 
 /* Điện thoại dọc: tên và ảnh nằm cạnh nhau, giới thiệu và nút ở ngay dưới, tất cả trong màn hình đầu */
 @media (max-width: 767px) and (orientation: portrait) {
-  .hero { align-items: start; padding-top: 5rem; min-height: auto; }
-  .hero__inner { grid-template-areas: "left photo" "right right"; grid-template-columns: minmax(0, 1fr) auto; align-items: end; gap: var(--space-s) .5rem; padding-bottom: var(--space-l); }
-  .hero__photo { width: min(40vw, 190px, 27svh); align-self: end; }
-  .hero__name { font-size: min(var(--fs-hero), 12.2vw); }
-  .hero__left .status { margin-bottom: .6rem; }
+  .hero { align-items: end; padding-top: 5rem; }
+  .hero__inner { grid-template-areas: "left" "right" "photo"; gap: var(--space-s); padding-bottom: 0; }
+  .hero__photo { width: min(86vw, 400px); margin-top: var(--space-s); }
+  .hero__photo::after { display: none; }
   .hero__intro { margin-bottom: var(--space-s); }
 }
+
 /* Điện thoại xoay ngang: 3 cột như máy tính, ảnh theo chiều cao màn hình */
 @media (max-width: 1023px) and (orientation: landscape) and (max-height: 560px) {
   .hero { align-items: center; padding-top: 3.8rem; min-height: 100svh; }
-  .hero__inner { grid-template-areas: "left photo right"; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); align-items: center; gap: 1rem; padding-bottom: 1rem; }
-  .hero__photo { width: calc(64svh * .74); align-self: end; }
+  .hero__inner { grid-template-areas: "left photo right"; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); align-items: center; gap: 1rem; padding-bottom: 0; }
+  .hero__photo { width: calc(72svh * .74); align-self: end; }
+  .hero__photo::after { display: none; }
   .hero__name { font-size: clamp(1.8rem, 10svh, 3.4rem); }
   .hero__intro { font-size: .95rem; max-width: none; }
   .btn-row .btn { min-height: 40px; padding-block: .5rem; }
 }
 /* iPad dọc: căn khối giữa màn hình, không để khoảng trống lớn phía trên */
 @media (min-width: 768px) and (max-width: 1023px) and (orientation: portrait) {
-  .hero { align-items: center; padding-top: 5rem; }
+  .hero { align-items: end; padding-top: 6rem; min-height: auto; }
+  .hero__inner { grid-template-areas: "left right" "photo photo"; grid-template-columns: 1fr 1fr; align-items: center; padding-bottom: 0; }
+  .hero__photo { width: min(62vw, 480px); }
+  .hero__photo::after { display: none; }
 }
 /* iPad Pro dọc (1024 × 1366): bỏ chiều cao đầy màn hình để không trống lớn phía trên và dưới */
 @media (min-width: 1024px) and (max-width: 1366px) and (orientation: portrait) {
-  .hero { min-height: auto; align-items: start; padding-top: 7rem; padding-bottom: var(--space-l); }
+  .hero { min-height: auto; align-items: end; padding-top: 7rem; }
 }
 
 /* ---------- 16. Màn hình lớn hơn ---------- */
@@ -624,12 +628,14 @@ html.lb-open, html.lb-open body { overflow: hidden; }
 }
 
 @media (min-width: 1024px) {
-  .hero { align-items: center; padding-top: 4rem; }
+  .hero { align-items: end; padding-top: 4rem; }
   .hero__inner {
-    grid-template-areas: "left photo right"; grid-template-columns: minmax(0, 1fr) minmax(300px, min(34vw, 430px)) minmax(0, 1fr);
-    align-items: end; padding-bottom: var(--space-l);
+    grid-template-areas: "left photo right"; grid-template-columns: minmax(0, 1fr) minmax(300px, min(36vw, calc((100svh - 4.5rem) * .74))) minmax(0, 1fr);
+    align-items: end; padding-bottom: 0;
   }
   .hero__photo { width: 100%; align-self: end; }
+  .hero__photo::after { display: none; }
+  .hero__left, .hero__right { margin-bottom: var(--space-xl); }
   .hero__left { align-self: center; position: relative; z-index: 3; margin-right: calc(-1 * min(6vw, 56px)); }
   .hero__right { align-self: center; padding-left: 1rem; }
   .hero__name { font-size: clamp(3.5rem, 1rem + 5.2vw, 6.6rem); }
