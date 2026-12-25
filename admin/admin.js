@@ -88,7 +88,7 @@
   window.addEventListener('beforeunload', e => { if (base && hasChanges()) e.preventDefault(); });
 
   /* ---------- Đăng nhập ---------- */
-  const TOKEN_URL = 'https://github.com/settings/personal-access-tokens/new?name=Chinh+sua+portfolio&description=Trang+chinh+sua+portfolio&target_name=' + CHT.OWNER + '&expires_in=365&contents=write';
+  const TOKEN_URL = 'https://github.com/settings/personal-access-tokens/new?name=Chinh+sua+portfolio&description=Trang+chinh+sua+portfolio&expires_in=365&contents=write';
 
   function gate(...body) { app.replaceChildren(h('main', { class: 'gate' }, h('div', { class: 'gate__card' }, h('p', { class: 'gate__logo' }, 'CHT'), ...body))); }
   function showLogin(message) {
