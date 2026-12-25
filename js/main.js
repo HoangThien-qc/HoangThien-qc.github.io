@@ -22,8 +22,8 @@
     if (b.dataset.titleEn) {              // trang chi tiết dự án
       document.title = l === 'vi' ? b.dataset.titleVi : b.dataset.titleEn;
     } else {
-      document.title = m.title;
-      $('meta[name="description"]').setAttribute('content', m.desc);
+      if (!$('title').hasAttribute('data-own')) document.title = m.title; // data-own, data-en, data-vi: do trang /admin/ ghi
+      var md = $('meta[name="description"]'); md.setAttribute('content', md.dataset[l] || m.desc);
       var ph = $('.hero__photo img'); if (ph) ph.alt = m.alt;
     }
     $('.skip-link').textContent = m.skip;
