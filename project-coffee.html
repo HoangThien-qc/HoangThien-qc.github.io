@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Coffee Trứng Hà Thành app — Cao Hoàng Thiện</title>
+  <meta name="description" content="Mobile app UI case study for Coffee Trứng Hà Thành: sign up, menu, ordering, payment and delivery tracking.">
+  <meta name="theme-color" content="#E8E8EC">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Coffee Trứng Hà Thành app — Cao Hoàng Thiện">
+  <meta property="og:description" content="Mobile app UI case study for Coffee Trứng Hà Thành: sign up, menu, ordering, payment and delivery tracking.">
+  <meta property="og:image" content="https://hoangthien-qc.github.io/assets/img/og-image.jpg">
+  <meta property="og:url" content="https://hoangthien-qc.github.io/project-coffee.html">
+  <link rel="canonical" href="https://hoangthien-qc.github.io/project-coffee.html">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="./assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;800&family=JetBrains+Mono:wght@500&display=swap">
+  <link rel="stylesheet" href="./css/style.css">
+  <script>
+    // Chọn ngôn ngữ và chế độ nhẹ trước khi vẽ trang để không bị nháy.
+    (function () {
+      var d = document.documentElement;
+      try { var l = localStorage.getItem('lang'); if (l === 'vi' || l === 'en') d.lang = l; } catch (e) {}
+      var n = navigator, c = n.connection || {};
+      var q = location.search;
+      var lite = /[?&]lite\b/.test(q) || (!/[?&]full\b/.test(q) && (
+        matchMedia('(max-width: 768px)').matches || matchMedia('(hover: none)').matches ||
+        (n.hardwareConcurrency && n.hardwareConcurrency <= 2) || (n.deviceMemory && n.deviceMemory <= 2) || c.saveData));
+      d.classList.add('js', lite ? 'lite' : 'full');
+    })();
+  </script>
+</head>
+<body class="pj-page" data-title-en="Coffee Trứng Hà Thành app — Cao Hoàng Thiện" data-title-vi="Ứng dụng Coffee Trứng Hà Thành — Cao Hoàng Thiện" data-desc-en="Mobile app UI case study for Coffee Trứng Hà Thành: sign up, menu, ordering, payment and delivery tracking.">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <!-- ============ THANH TRÊN ============ -->
+  <header class="topbar" id="top">
+    <a class="logo" href="./index.html" aria-label="CHT — Cao Hoàng Thiện, home">CHT<span class="logo__dot"></span></a>
+    <div class="topbar__right">
+      <button class="pill pill--ghost lang-toggle" type="button" aria-label="EN / VI — switch language, đổi ngôn ngữ">
+        <span class="lang-toggle__opt" data-l="en">EN</span><span class="lang-toggle__sep">/</span><span class="lang-toggle__opt" data-l="vi">VI</span>
+      </button>
+      <a class="pill pill--dark hide-sm" href="./index.html#contact"><span lang="en">Let's talk</span><span lang="vi">Liên hệ</span></a>
+      <button class="pill pill--ghost menu-toggle" type="button" aria-expanded="false" aria-controls="menu">
+        <span class="hide-sm">Menu</span><span class="menu-toggle__icon" aria-hidden="true"><i></i><i></i></span>
+        <span class="sr-only">Open menu</span>
+      </button>
+    </div>
+  </header>
+
+  <nav class="menu" id="menu" aria-label="Main">
+    <ol class="menu__list">
+      <li><a href="./index.html#about"><span class="mono">01</span><span lang="en">About</span><span lang="vi">Giới thiệu</span></a></li>
+      <li><a href="./index.html#experience"><span class="mono">02</span><span lang="en">Experience</span><span lang="vi">Kinh nghiệm</span></a></li>
+      <li><a href="./index.html#projects"><span class="mono">03</span><span lang="en">Projects</span><span lang="vi">Dự án</span></a></li>
+      <li><a href="./index.html#skills"><span class="mono">04</span><span lang="en">Skills</span><span lang="vi">Kỹ năng</span></a></li>
+      <li><a href="./index.html#education"><span class="mono">05</span><span lang="en">Education</span><span lang="vi">Học vấn</span></a></li>
+      <li><a href="./index.html#contact"><span class="mono">06</span><span lang="en">Contact</span><span lang="vi">Liên hệ</span></a></li>
+    </ol>
+  </nav>
+
+
+  <main id="main" class="pj">
+    <section class="pj-hero container">
+      <a class="pj-back mono" href="./index.html#projects"><span aria-hidden="true">←</span> <span lang="en">All projects</span><span lang="vi">Tất cả dự án</span></a>
+      <p class="mono pj-num reveal">02 · Mobile app · UI design</p>
+      <h1 class="pj-title reveal"><span lang="en">Coffee Trứng Hà Thành</span><span lang="vi">Coffee Trứng Hà Thành</span></h1>
+      <div class="pj-lead reveal"><p lang="en">Hà Thành Egg Coffee is a well-known name among coffee lovers. Its shop sits on Trương Phước Phan Street in Bình Tân, linking Lê Văn Quới and Hương Lộ 2. This mobile app project brings the brand to customers' phones.</p>
+<p lang="vi">Cà phê trứng Hà Thành là cái tên quen thuộc với người yêu cà phê. Quán nằm trên đường Trương Phước Phan, Bình Tân, nối liền Lê Văn Quới và Hương Lộ 2. Dự án ứng dụng mobile này đưa thương hiệu đến điện thoại của khách hàng.</p></div>
+      <div class="pj-meta reveal"><div class="pj-meta__item"><p class="mono"><span lang="en">Role</span><span lang="vi">Vai trò</span></p><p>UI/UX designer</p></div><div class="pj-meta__item"><p class="mono"><span lang="en">Type</span><span lang="vi">Loại</span></p><p><span lang="en">Mobile app</span><span lang="vi">Ứng dụng mobile</span></p></div><div class="pj-meta__item"><p class="mono"><span lang="en">Tools</span><span lang="vi">Công cụ</span></p><ul class="chips pj-meta__chips"><li>Figma</li><li>Illustrator</li></ul></div><div class="pj-meta__item"><p class="mono"><span lang="en">Focus</span><span lang="vi">Trọng tâm</span></p><ul class="chips pj-meta__chips"><li>Auto layout</li><li>Components</li></ul></div></div>
+    </section>
+    <section class="pj-cover container reveal"><button type="button" class="zoom" data-full="./assets/img/projects/coffee-cover.webp"><img src="./assets/img/projects/coffee-cover-sm.webp" srcset="./assets/img/projects/coffee-cover-sm.webp 760w, ./assets/img/projects/coffee-cover.webp 1400w" sizes="(max-width: 1279px) 94vw, 1200px" width="1400" height="749" alt="Coffee Trứng Hà Thành app presentation board" loading="lazy" decoding="async"></button></section>
+    <section class="pj-block container ">
+      <div class="pj-block__text reveal">
+        <p class="mono pj-label"><span lang="en">Goal</span><span lang="vi">Mục tiêu</span></p>
+        <h2 class="pj-h2"><span lang="en">Why the brand needed an app</span><span lang="vi">Vì sao thương hiệu cần một ứng dụng</span></h2>
+        <p lang="en">The app aims to strengthen the brand's presence among a wider audience. It also makes it easier to manage customer coffee habits through software instead of by hand.</p>
+<p lang="vi">Ứng dụng giúp thương hiệu hiện diện rộng rãi hơn với nhiều nhóm khách hàng. Đồng thời, việc quản lý thói quen uống cà phê của khách được chuyển sang phần mềm thay vì làm thủ công.</p><ul class="pj-feats"><li><h3><span lang="en">Create an account</span><span lang="vi">Tạo tài khoản</span></h3><p lang="en">Sign up and manage a personal profile.</p>
+<p lang="vi">Đăng ký và quản lý hồ sơ cá nhân.</p></li><li><h3><span lang="en">Order and pay</span><span lang="vi">Đặt món và thanh toán</span></h3><p lang="en">Pick drinks, review the order and pay in a few taps.</p>
+<p lang="vi">Chọn đồ uống, xem lại đơn và thanh toán chỉ với vài lần chạm.</p></li><li><h3><span lang="en">Track delivery</span><span lang="vi">Theo dõi giao hàng</span></h3><p lang="en">Follow the order on a map until it arrives.</p>
+<p lang="vi">Theo dõi đơn hàng trên bản đồ cho đến khi nhận được.</p></li><li><h3><span lang="en">Browse the menu</span><span lang="vi">Xem menu</span></h3><p lang="en">Drinks and food grouped into clear categories.</p>
+<p lang="vi">Đồ uống và món ăn được chia nhóm rõ ràng.</p></li></ul>
+      </div>
+      <div class="pj-block__media reveal"><div class="pj-phones"><figure class="pj-phone reveal"><button type="button" class="zoom" data-full="./assets/img/projects/coffee-splash.webp"><img src="./assets/img/projects/coffee-splash-sm.webp" width="420" height="910" alt="Welcome screen" loading="lazy" decoding="async"></button><figcaption class="mono"><span lang="en">Welcome</span><span lang="vi">Màn chào</span></figcaption></figure><figure class="pj-phone reveal"><button type="button" class="zoom" data-full="./assets/img/projects/coffee-home.webp"><img src="./assets/img/projects/coffee-home-sm.webp" width="420" height="910" alt="Home screen" loading="lazy" decoding="async"></button><figcaption class="mono"><span lang="en">Home</span><span lang="vi">Trang chủ</span></figcaption></figure></div></div>
+    </section>
+    <section class="pj-screens container">
+      <p class="mono pj-label reveal"><span lang="en">Key screens</span><span lang="vi">Màn hình chính</span></p>
+      <h2 class="pj-h2 reveal"><span lang="en">Mockups of the main flows</span><span lang="vi">Mockup các luồng chính</span></h2>
+      <div class="pj-screens__row"><figure class="pj-phone reveal"><button type="button" class="zoom" data-full="./assets/img/projects/coffee-signup.webp"><img src="./assets/img/projects/coffee-signup-sm.webp" width="420" height="894" alt="Sign up screen" loading="lazy" decoding="async"></button><figcaption class="mono"><span lang="en">Sign up</span><span lang="vi">Đăng ký</span></figcaption></figure><figure class="pj-phone reveal"><button type="button" class="zoom" data-full="./assets/img/projects/coffee-profile.webp"><img src="./assets/img/projects/coffee-profile-sm.webp" width="375" height="812" alt="Profile screen" loading="lazy" decoding="async"></button><figcaption class="mono"><span lang="en">Profile</span><span lang="vi">Hồ sơ</span></figcaption></figure><figure class="pj-phone reveal"><button type="button" class="zoom" data-full="./assets/img/projects/coffee-menu.webp"><img src="./assets/img/projects/coffee-menu-sm.webp" width="420" height="910" alt="Menu screen" loading="lazy" decoding="async"></button><figcaption class="mono"><span lang="en">Menu</span><span lang="vi">Menu</span></figcaption></figure><figure class="pj-phone reveal"><button type="button" class="zoom" data-full="./assets/img/projects/coffee-order.webp"><img src="./assets/img/projects/coffee-order-sm.webp" width="375" height="812" alt="Order screen" loading="lazy" decoding="async"></button><figcaption class="mono"><span lang="en">My order</span><span lang="vi">Đơn hàng</span></figcaption></figure><figure class="pj-phone reveal"><button type="button" class="zoom" data-full="./assets/img/projects/coffee-delivery.webp"><img src="./assets/img/projects/coffee-delivery-sm.webp" width="420" height="869" alt="Delivery tracking screen" loading="lazy" decoding="async"></button><figcaption class="mono"><span lang="en">Delivery</span><span lang="vi">Giao hàng</span></figcaption></figure><figure class="pj-phone reveal"><button type="button" class="zoom" data-full="./assets/img/projects/coffee-qr.webp"><img src="./assets/img/projects/coffee-qr-sm.webp" width="420" height="910" alt="QR member screen" loading="lazy" decoding="async"></button><figcaption class="mono"><span lang="en">QR member</span><span lang="vi">Thẻ thành viên QR</span></figcaption></figure></div>
+    </section>
+
+    <section class="pj-take container reveal">
+      <p class="mono"><span lang="en">Takeaway</span><span lang="vi">Bài học</span></p>
+      <blockquote><span lang="en">Auto layout and components are what I focus on in every design. This project showed me I need stronger components to standardize pages, so later updates are easier than editing each screen by hand.</span><span lang="vi">Auto layout và component là hai điều tôi chú trọng trong mọi thiết kế. Dự án này cho tôi thấy cần xây component chặt chẽ hơn để chuẩn hoá các trang, giúp cập nhật về sau dễ hơn so với sửa từng màn hình.</span></blockquote>
+    </section>
+    <section class="pj-next dark-zone">
+      <a class="container pj-next__link" href="./project-bigboy.html">
+        <span class="mono"><span lang="en">Next project</span><span lang="vi">Dự án tiếp theo</span> · 03</span>
+        <span class="pj-next__title"><span lang="en">BigBoy Sneaker</span><span lang="vi">BigBoy Sneaker</span> <span class="btn__arrow" aria-hidden="true">→</span></span>
+        <img src="./assets/img/projects/bigboy-home-sm.webp" alt="" width="760" height="427" loading="lazy" decoding="async">
+      </a>
+      <footer class="footer container">
+        <p>© 2026 Cao Hoàng Thiện · <span lang="en">Designed &amp; tested with care</span><span lang="vi">Thiết kế và kiểm thử tỉ mỉ</span></p>
+        <a class="footer__top" href="#top"><span lang="en">Back to top</span><span lang="vi">Lên đầu trang</span> ↑</a>
+      </footer>
+    </section>
+  </main>
+
+  <dialog class="lightbox" aria-label="Image preview">
+    <button class="lightbox__close" type="button" aria-label="Close">×</button>
+    <img src="" alt="">
+  </dialog>
+
+  <div class="cursor" aria-hidden="true"><span class="cursor__dot"></span><span class="cursor__ring"></span></div>
+
+  <script src="./js/main.js" defer></script>
+</body>
+</html>

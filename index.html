@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cao Hoàng Thiện — Quality Control / Manual QC</title>
+  <meta name="description" content="Manual QC with 4+ years testing web apps, ERP systems and mobile products. Open to work — onsite, hybrid or remote.">
+  <meta name="theme-color" content="#E8E8EC">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Cao Hoàng Thiện — Quality Control / Manual QC">
+  <meta property="og:description" content="Manual QC with 4+ years testing web apps, ERP systems and mobile products. Open to work.">
+  <meta property="og:image" content="https://hoangthien-qc.github.io/assets/img/og-image.jpg">
+  <meta property="og:url" content="https://hoangthien-qc.github.io/">
+  <link rel="canonical" href="https://hoangthien-qc.github.io/">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="./assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;800&family=JetBrains+Mono:wght@500&display=swap">
+  <link rel="stylesheet" href="./css/style.css">
+  <script>
+    // Chọn ngôn ngữ và chế độ nhẹ trước khi vẽ trang để không bị nháy.
+    (function () {
+      var d = document.documentElement;
+      try { var l = localStorage.getItem('lang'); if (l === 'vi' || l === 'en') d.lang = l; } catch (e) {}
+      var n = navigator, c = n.connection || {};
+      var q = location.search;
+      var lite = /[?&]lite\b/.test(q) || (!/[?&]full\b/.test(q) && (
+        matchMedia('(max-width: 768px)').matches || matchMedia('(hover: none)').matches ||
+        (n.hardwareConcurrency && n.hardwareConcurrency <= 2) || (n.deviceMemory && n.deviceMemory <= 2) || c.saveData));
+      d.classList.add('js', lite ? 'lite' : 'full');
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ============ THANH TRÊN ============ -->
+  <header class="topbar" id="top">
+    <a class="logo" href="#top" aria-label="CHT — Cao Hoàng Thiện, home">CHT<span class="logo__dot"></span></a>
+    <div class="topbar__right">
+      <button class="pill pill--ghost lang-toggle" type="button" aria-label="EN / VI — switch language, đổi ngôn ngữ">
+        <span class="lang-toggle__opt" data-l="en">EN</span><span class="lang-toggle__sep">/</span><span class="lang-toggle__opt" data-l="vi">VI</span>
+      </button>
+      <a class="pill pill--dark hide-sm" href="#contact"><span lang="en">Let's talk</span><span lang="vi">Liên hệ</span></a>
+      <button class="pill pill--ghost menu-toggle" type="button" aria-expanded="false" aria-controls="menu">
+        <span class="hide-sm">Menu</span><span class="menu-toggle__icon" aria-hidden="true"><i></i><i></i></span>
+        <span class="sr-only">Open menu</span>
+      </button>
+    </div>
+  </header>
+
+  <nav class="menu" id="menu" aria-label="Main">
+    <ol class="menu__list">
+      <li><a href="#about"><span class="mono">01</span><span lang="en">About</span><span lang="vi">Giới thiệu</span></a></li>
+      <li><a href="#experience"><span class="mono">02</span><span lang="en">Experience</span><span lang="vi">Kinh nghiệm</span></a></li>
+      <li><a href="#projects"><span class="mono">03</span><span lang="en">Projects</span><span lang="vi">Dự án</span></a></li>
+      <li><a href="#skills"><span class="mono">04</span><span lang="en">Skills</span><span lang="vi">Kỹ năng</span></a></li>
+      <li><a href="#education"><span class="mono">05</span><span lang="en">Education</span><span lang="vi">Học vấn</span></a></li>
+      <li><a href="#contact"><span class="mono">06</span><span lang="en">Contact</span><span lang="vi">Liên hệ</span></a></li>
+    </ol>
+  </nav>
+
+  <main id="main">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" aria-labelledby="hero-name">
+      <div class="hero__marquee" aria-hidden="true">
+        <div class="marquee__track">
+          <span>QUALITY · CONTROL · DETAIL · </span><span>QUALITY · CONTROL · DETAIL · </span>
+        </div>
+      </div>
+
+      <div class="blob" aria-hidden="true"><span></span></div>
+
+      <div class="hero__inner container">
+        <div class="hero__left reveal">
+          <p class="status"><span class="status__dot" aria-hidden="true"></span><span lang="en">Open to work</span><span lang="vi">Sẵn sàng nhận việc</span></p>
+          <h1 class="hero__name" id="hero-name">Cao<br>Hoàng Thiện</h1>
+          <p class="hero__role mono">Quality Control · Manual QC</p>
+        </div>
+
+        <figure class="hero__photo">
+          <img src="./assets/img/avatar.webp"
+               srcset="./assets/img/avatar-sm.webp 900w, ./assets/img/avatar.webp 1400w"
+               sizes="(max-width: 768px) 70vw, 34vw"
+               width="838" height="1132" alt="Portrait of Cao Hoàng Thiện" fetchpriority="high">
+        </figure>
+
+        <div class="hero__right reveal">
+          <p class="hero__intro">
+            <span lang="en">I find the bugs before your users do — with the patience of a perfectionist and the responsibility to own every result.</span>
+            <span lang="vi">Tôi tìm ra lỗi trước khi người dùng của bạn gặp phải — bằng sự tỉ mỉ của người cầu toàn và tinh thần chịu trách nhiệm đến cùng.</span>
+          </p>
+          <div class="btn-row">
+            <a class="btn btn--glow" lang="en" href="./assets/cv/cao-hoang-thien-qc.pdf" download>
+              <span>Download CV</span><span class="btn__arrow" aria-hidden="true">↓</span>
+            </a>
+            <a class="btn btn--glow" lang="vi" href="./assets/cv/cao-hoang-thien-qc-vi.pdf" download>
+              <span>Tải CV</span><span class="btn__arrow" aria-hidden="true">↓</span>
+            </a>
+            <a class="btn btn--outline" href="#contact"><span lang="en">Contact me</span><span lang="vi">Liên hệ</span><span class="btn__arrow" aria-hidden="true">→</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SỐ LIỆU (NỀN TỐI) ============ -->
+    <div class="dark-zone">
+      <section class="stats container" aria-label="Key numbers">
+        <div class="stat reveal">
+          <p class="stat__num"><span class="count" data-to="4">4</span>+</p>
+          <p class="stat__label mono"><span lang="en">years in QC</span><span lang="vi">năm làm QC</span></p>
+        </div>
+        <div class="stat reveal">
+          <p class="stat__num">~<span class="count" data-to="100">100</span></p>
+          <p class="stat__label mono"><span lang="en">projects tested</span><span lang="vi">dự án đã kiểm thử</span></p>
+        </div>
+        <div class="stat reveal">
+          <p class="stat__num"><span class="count" data-from="0" data-to="80">80</span>–<span class="count" data-to="90">90</span>%</p>
+          <p class="stat__label mono"><span lang="en">bugs caught before production</span><span lang="vi">lỗi bắt được trước khi lên production</span></p>
+        </div>
+      </section>
+    </div>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="about section container" id="about" aria-labelledby="about-title">
+      <p class="eyebrow mono reveal"><span class="eyebrow__num">01</span> — <span lang="en">About</span><span lang="vi">Giới thiệu</span></p>
+      <h2 class="section-title reveal" id="about-title">
+        <span lang="en">Details matter. I check them all.</span>
+        <span lang="vi">Chi tiết quan trọng. Tôi kiểm tra tất cả.</span>
+      </h2>
+      <div class="about__grid">
+        <div class="about__text">
+          <div lang="en">
+            <p class="reveal">I'm a Quality Control specialist who genuinely enjoys the details most people skip. I'm a perfectionist by nature: I want every product I touch to reach the highest standard it can, and I take full ownership when something slips on my side.</p>
+            <p class="reveal">For over 4 years at Cánh Cam Agency and CREQA VN, I've tested close to 100 web, ERP and mobile projects — writing test cases from requirements, tracking defects in Jira, testing APIs with Postman and working closely with Developers and BAs until every fix is verified. A background in UI design also gives me a sharp eye for checking interfaces against Figma.</p>
+            <p class="reveal">I'm always learning, I deliver on deadline, and I'm open to onsite, hybrid or remote roles.</p>
+          </div>
+          <div lang="vi">
+            <p class="reveal">Tôi là chuyên viên Quality Control thật sự thích những chi tiết mà người khác hay bỏ qua. Bản tính cầu toàn khiến tôi luôn muốn mọi sản phẩm mình kiểm thử đạt mức tốt nhất có thể, và tôi nhận trách nhiệm đầy đủ khi có sai sót xuất phát từ mình.</p>
+            <p class="reveal">Hơn 4 năm làm việc tại Cánh Cam Agency và CREQA VN, tôi đã kiểm thử gần 100 dự án web, ERP và mobile: viết test case từ yêu cầu, quản lý lỗi trên Jira, test API bằng Postman và phối hợp chặt với Developer, BA cho đến khi mọi lỗi được xác nhận đã sửa. Nền tảng thiết kế UI cũng giúp tôi soi giao diện so với Figma rất kỹ.</p>
+            <p class="reveal">Tôi luôn học hỏi, đúng deadline, và sẵn sàng làm onsite, hybrid hoặc remote.</p>
+          </div>
+        </div>
+        <aside class="about__side reveal">
+          <p class="mono label"><span lang="en">Interests</span><span lang="vi">Sở thích</span></p>
+          <ul class="tags">
+            <li><span lang="en">Gaming</span><span lang="vi">Chơi game</span></li>
+            <li><span lang="en">Design</span><span lang="vi">Thiết kế</span></li>
+            <li><span lang="en">Sports</span><span lang="vi">Thể thao</span></li>
+          </ul>
+          <p class="mono label"><span lang="en">Based in</span><span lang="vi">Nơi ở</span></p>
+          <p class="about__loc"><span lang="en">Ho Chi Minh City, Vietnam</span><span lang="vi">TP. Hồ Chí Minh, Việt Nam</span></p>
+          <p class="mono label"><span lang="en">Work mode</span><span lang="vi">Hình thức</span></p>
+          <p class="about__loc">Onsite · Hybrid · Remote</p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ============ EXPERIENCE ============ -->
+    <section class="experience section" id="experience" aria-labelledby="exp-title">
+      <div class="experience__bg" aria-hidden="true"></div>
+      <div class="container">
+        <p class="eyebrow mono reveal"><span class="eyebrow__num">02</span> — <span lang="en">Experience</span><span lang="vi">Kinh nghiệm</span></p>
+        <h2 class="section-title reveal" id="exp-title"><span lang="en">Where I've been testing</span><span lang="vi">Hành trình kiểm thử</span></h2>
+
+        <ol class="timeline">
+          <li class="tl-line" aria-hidden="true"><span class="tl-line__fill"></span></li>
+
+          <!-- CREQA VN -->
+          <li class="tl-item tl-item--violet">
+            <div class="tl-item__year"><span class="year-pill mono">2025 — <span lang="en">Present</span><span lang="vi">Hiện tại</span></span></div>
+            <span class="tl-item__dot" aria-hidden="true"></span>
+            <article class="job">
+              <header class="job__head">
+                <span class="logo-badge"><img src="./assets/img/logos/creqa.webp" alt="CREQA VN logo" width="56" height="56" onerror="this.parentNode.classList.add('no-img');this.remove()"><span class="logo-badge__mono">CQ</span></span>
+                <div class="job__title">
+                  <h3>CREQA VN</h3>
+                  <p class="mono">QC / Software Tester</p>
+                </div>
+                <span class="now-badge mono"><span class="status__dot" aria-hidden="true"></span><span lang="en">Current</span><span lang="vi">Đang làm</span></span>
+              </header>
+
+              <div class="job__body">
+                <ul class="duties">
+                  <li><span class="duty__icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="20" height="20"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M9 11l3 3 8-8M20 12v6a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h9"/></svg></span>
+                    <div><h4><span lang="en">Testing execution</span><span lang="vi">Thực thi kiểm thử</span></h4>
+                    <p lang="en">Functional, non-functional, integration, compatibility and API testing for web apps, using Postman.</p>
+                    <p lang="vi">Kiểm thử chức năng, phi chức năng, tích hợp, tương thích và API (Postman) cho ứng dụng web.</p></div></li>
+                  <li><span class="duty__icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="20" height="20"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/></svg></span>
+                    <div><h4><span lang="en">Test design &amp; defect management</span><span lang="vi">Thiết kế test và quản lý lỗi</span></h4>
+                    <p lang="en">Test cases, scenarios and checklists built from requirements; bugs tracked and managed in Jira.</p>
+                    <p lang="vi">Viết test case, kịch bản và checklist từ yêu cầu; theo dõi và quản lý lỗi trên Jira.</p></div></li>
+                  <li><span class="duty__icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="20" height="20"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></span>
+                    <div><h4><span lang="en">Collaboration &amp; quality</span><span lang="vi">Phối hợp và chất lượng</span></h4>
+                    <p lang="en">Work with Developers and BAs to clarify requirements, reproduce issues and re-verify fixes across release cycles.</p>
+                    <p lang="vi">Phối hợp với Developer và BA để làm rõ yêu cầu, tái hiện lỗi và kiểm tra lại bản sửa qua từng đợt release.</p></div></li>
+                  <li><span class="duty__icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="20" height="20"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/></svg></span>
+                    <div><h4><span lang="en">Automation (learning)</span><span lang="vi">Kiểm thử tự động (đang học)</span></h4>
+                    <p lang="en">Joining basic automation testing activities to help the team release faster.</p>
+                    <p lang="vi">Tham gia các hoạt động kiểm thử tự động cơ bản để giúp nhóm release nhanh hơn.</p></div></li>
+                </ul>
+
+                <div class="highlights">
+                  <p class="mono highlights__label"><span lang="en">Highlights</span><span lang="vi">Điểm nhấn</span></p>
+                  <article class="hl hl--high">
+                    <p class="mono hl__tag">#01 · SEVERITY: HIGH · VERIFIED</p>
+                    <h4><span lang="en">API security bug caught before release</span><span lang="vi">Bắt lỗi bảo mật API trước khi phát hành</span></h4>
+                    <p lang="en">Found during Postman testing, reported with clear reproduction steps and re-verified after the fix.</p>
+                    <p lang="vi">Phát hiện khi test bằng Postman, báo lỗi kèm các bước tái hiện rõ ràng và kiểm tra lại sau khi sửa.</p>
+                  </article>
+                  <article class="hl hl--mid">
+                    <p class="mono hl__tag">#02 · MOBILE · DONE</p>
+                    <h4><span lang="en">iPhone Dual test suite at launch</span><span lang="vi">Bộ test case iPhone Dual ngay khi ra mắt</span></h4>
+                    <p lang="en">Wrote test cases for the device's new behavior as soon as it launched.</p>
+                    <p lang="vi">Viết test case cho các hành vi mới của thiết bị ngay khi vừa ra mắt.</p>
+                  </article>
+                </div>
+              </div>
+              <ul class="chips"><li>Postman</li><li>Jira</li><li>API</li><li>Mobile</li><li>Regression</li></ul>
+            </article>
+          </li>
+
+          <!-- Cánh Cam Agency -->
+          <li class="tl-item tl-item--coral">
+            <div class="tl-item__year"><span class="year-pill mono">2022 — 2025</span></div>
+            <span class="tl-item__dot" aria-hidden="true"></span>
+            <article class="job">
+              <header class="job__head">
+                <span class="logo-badge logo-badge--wide"><img src="./assets/img/logos/canhcam.svg" alt="Cánh Cam Agency logo" width="194" height="31" onerror="this.parentNode.classList.add('no-img');this.remove()"><span class="logo-badge__mono">CC</span></span>
+                <div class="job__title">
+                  <h3>Cánh Cam Agency</h3>
+                  <p class="mono">QC / Website Quality Control</p>
+                </div>
+              </header>
+
+              <div class="job__body">
+                <ul class="duties">
+                  <li><span class="duty__icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="20" height="20"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M3 3h18v14H3zM8 21h8M12 17v4"/></svg></span>
+                    <div><h4><span lang="en">ERP &amp; web testing</span><span lang="vi">Kiểm thử ERP và website</span></h4>
+                    <p lang="en">QC and end-to-end functional testing for websites and internal ERP systems.</p>
+                    <p lang="vi">QC và kiểm thử chức năng end-to-end cho website và hệ thống ERP nội bộ.</p></div></li>
+                  <li><span class="duty__icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="20" height="20"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35M11 19a8 8 0 1 0 0-16 8 8 0 0 0 0 16z"/></svg></span>
+                    <div><h4><span lang="en">Requirement analysis</span><span lang="vi">Phân tích yêu cầu</span></h4>
+                    <p lang="en">Analyzed business flows and role-based access to design test cases and validate behavior against specs.</p>
+                    <p lang="vi">Phân tích luồng nghiệp vụ và phân quyền để thiết kế test case, đối chiếu hệ thống với đặc tả.</p></div></li>
+                  <li><span class="duty__icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="20" height="20"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M8 2v4M16 2v4M3 10h18M5 4h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z"/></svg></span>
+                    <div><h4><span lang="en">Bug handling &amp; delivery</span><span lang="vi">Xử lý lỗi và bàn giao</span></h4>
+                    <p lang="en">Identified, logged and followed up issues with Developers to ensure bug-free delivery.</p>
+                    <p lang="vi">Phát hiện, ghi nhận và theo sát lỗi với Developer để bàn giao sản phẩm không lỗi.</p></div></li>
+                  <li><span class="duty__icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="20" height="20"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 19l7-7 3 3-7 7-3-3zM18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5zM2 2l7.59 7.59M11 13a2 2 0 1 0 0-4 2 2 0 0 0 0 4z"/></svg></span>
+                    <div><h4><span lang="en">UI/UX &amp; site admin</span><span lang="vi">UI/UX và quản trị web</span></h4>
+                    <p lang="en">Checked UI/UX against Figma and Adobe designs, and supported WordPress content management.</p>
+                    <p lang="vi">Đối chiếu UI/UX với thiết kế Figma và Adobe, đồng thời hỗ trợ quản trị nội dung WordPress.</p></div></li>
+                </ul>
+
+                <div class="highlights">
+                  <p class="mono highlights__label"><span lang="en">Highlights</span><span lang="vi">Điểm nhấn</span></p>
+                  <div class="hl hl--num">
+                    <p class="hl__big">10</p>
+                    <p lang="en">client websites tracked side by side in one test case workbook.</p>
+                    <p lang="vi">website khách hàng được theo dõi song song trong một bộ test case.</p>
+                  </div>
+                  <article class="hl hl--mid">
+                    <p class="mono hl__tag">TRAINING · COMPLETED</p>
+                    <h4><span lang="en">Project Management course</span><span lang="vi">Khoá đào tạo Project Management</span></h4>
+                    <p lang="en">Improved coordination and process control, and learned to design UI mockups and landing pages.</p>
+                    <p lang="vi">Nâng cao khả năng điều phối và kiểm soát quy trình, học thêm thiết kế mockup UI và landing page.</p>
+                  </article>
+                  <a class="hl hl--link" href="./project-qc.html">
+                    <span lang="en">See my Cánh Cam test cases</span><span lang="vi">Xem dự án test case ở Cánh Cam</span><span class="btn__arrow" aria-hidden="true">→</span>
+                  </a>
+                </div>
+              </div>
+              <ul class="chips"><li>ERP</li><li>Figma</li><li>WordPress</li><li>Google Sheets</li></ul>
+            </article>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section class="projects dark-zone" id="projects" aria-labelledby="proj-title">
+      <div class="container section">
+        <p class="eyebrow mono reveal"><span class="eyebrow__num">03</span> — <span lang="en">Projects</span><span lang="vi">Dự án</span></p>
+        <h2 class="section-title reveal" id="proj-title"><span lang="en">Selected projects</span><span lang="vi">Dự án tiêu biểu</span></h2>
+        <p class="section-note reveal">
+          <span lang="en">Three projects from my QC and design work. Click any image to open the full case study.</span>
+          <span lang="vi">Ba dự án tiêu biểu từ công việc QC và thiết kế của tôi. Bấm vào ảnh bất kỳ để xem chi tiết dự án.</span>
+        </p>
+
+        <div class="cases">
+          <!-- 01 QC -->
+          <article class="case case--violet">
+            <div class="case__media case__media--qc">
+              <a class="shot shot--a" href="./project-qc.html" aria-label="Open case study: Manual testing at Cánh Cam">
+                <img src="./assets/img/projects/qc-testcase-soumaki-sm.webp" srcset="./assets/img/projects/qc-testcase-soumaki-sm.webp 760w, ./assets/img/projects/qc-testcase-soumaki.webp 1400w" sizes="(max-width: 1023px) 92vw, 40vw" width="760" height="427" alt="Soumaki test case sheet" loading="lazy" decoding="async"></a>
+              <a class="shot shot--b" href="./project-qc.html" tabindex="-1" aria-hidden="true">
+                <img src="./assets/img/projects/qc-site-soumaki-sm.webp" width="760" height="427" alt="" loading="lazy" decoding="async"></a>
+              <a class="shot shot--c" href="./project-qc.html" tabindex="-1" aria-hidden="true">
+                <img src="./assets/img/projects/qc-checklist-sm.webp" width="760" height="427" alt="" loading="lazy" decoding="async"></a>
+            </div>
+            <div class="case__text">
+              <p class="mono case__num">01 · Manual testing · Cánh Cam</p>
+              <h3 class="case__title"><span lang="en">QC for client websites</span><span lang="vi">QC cho website khách hàng</span></h3>
+              <p lang="en">Manual testing after the coding stage and before client acceptance: writing test cases from the SOW and Figma design, testing preview sites, logging every issue with a screenshot and following it with Developers until done.</p>
+              <p lang="vi">Kiểm thử thủ công sau giai đoạn code và trước khi khách hàng nghiệm thu: viết test case theo SOW và thiết kế Figma, test trên site preview, ghi lại từng lỗi kèm ảnh chụp và theo sát với Developer đến khi hoàn tất.</p>
+              <ul class="chips chips--dark"><li>Test case</li><li>Checklist</li><li>Figma</li><li>Google Sheets</li></ul>
+              <a class="btn btn--glow" href="./project-qc.html"><span lang="en">View case study</span><span lang="vi">Xem chi tiết</span><span class="btn__arrow" aria-hidden="true">→</span></a>
+            </div>
+          </article>
+
+          <!-- 02 Coffee -->
+          <article class="case case--coral">
+            <div class="case__media case__media--phones">
+              <a class="shot shot--phone" href="./project-coffee.html" aria-label="Open case study: Coffee Trứng Hà Thành app">
+                <img src="./assets/img/projects/coffee-splash-sm.webp" width="420" height="910" alt="Coffee app welcome screen" loading="lazy" decoding="async"></a>
+              <a class="shot shot--phone" href="./project-coffee.html" tabindex="-1" aria-hidden="true">
+                <img src="./assets/img/projects/coffee-home-sm.webp" width="420" height="910" alt="" loading="lazy" decoding="async"></a>
+              <a class="shot shot--phone" href="./project-coffee.html" tabindex="-1" aria-hidden="true">
+                <img src="./assets/img/projects/coffee-delivery-sm.webp" width="420" height="869" alt="" loading="lazy" decoding="async"></a>
+            </div>
+            <div class="case__text">
+              <p class="mono case__num">02 · Mobile app · UI design</p>
+              <h3 class="case__title">Coffee Trứng Hà Thành</h3>
+              <p lang="en">A mobile app for a well-known egg coffee brand on Trương Phước Phan Street, Bình Tân, built to reach a wider audience and manage customer coffee habits through software: sign up, menu, ordering and payment, delivery tracking.</p>
+              <p lang="vi">Ứng dụng mobile cho thương hiệu cà phê trứng quen thuộc trên đường Trương Phước Phan, Bình Tân, giúp tiếp cận nhiều khách hơn và quản lý thói quen uống cà phê bằng phần mềm: đăng ký, xem menu, đặt món và thanh toán, theo dõi giao hàng.</p>
+              <ul class="chips chips--dark"><li>Figma</li><li>Auto layout</li><li>Components</li><li>Illustrator</li></ul>
+              <a class="btn btn--glow" href="./project-coffee.html"><span lang="en">View case study</span><span lang="vi">Xem chi tiết</span><span class="btn__arrow" aria-hidden="true">→</span></a>
+            </div>
+          </article>
+
+          <!-- 03 BigBoy -->
+          <article class="case case--violet">
+            <div class="case__media case__media--web">
+              <a class="shot shot--a" href="./project-bigboy.html" aria-label="Open case study: BigBoy Sneaker website">
+                <img src="./assets/img/projects/bigboy-home-sm.webp" width="760" height="760" alt="BigBoy Sneaker homepage" loading="lazy" decoding="async"></a>
+              <a class="shot shot--b" href="./project-bigboy.html" tabindex="-1" aria-hidden="true">
+                <img src="./assets/img/projects/bigboy-erd-sm.webp" width="760" height="544" alt="" loading="lazy" decoding="async"></a>
+              <a class="shot shot--c" href="./project-bigboy.html" tabindex="-1" aria-hidden="true">
+                <img src="./assets/img/projects/bigboy-style-sm.webp" width="760" height="620" alt="" loading="lazy" decoding="async"></a>
+            </div>
+            <div class="case__text">
+              <p class="mono case__num">03 · E-commerce · Freelance</p>
+              <h3 class="case__title">BigBoy Sneaker</h3>
+              <p lang="en">An online store for men's athletic shoes in larger sizes in Vietnam. I designed the product listing and detail pages, a promotion banner system and an ERD for the data workflow, while coordinating a small freelance team.</p>
+              <p lang="vi">Cửa hàng online giày thể thao size lớn cho nam tại Việt Nam. Tôi thiết kế trang danh sách và chi tiết sản phẩm, hệ thống banner khuyến mãi, sơ đồ ERD cho luồng dữ liệu, đồng thời điều phối một nhóm freelance nhỏ.</p>
+              <ul class="chips chips--dark"><li>Figma</li><li>Photoshop</li><li>ERD</li><li>Teamwork</li></ul>
+              <a class="btn btn--glow" href="./project-bigboy.html"><span lang="en">View case study</span><span lang="vi">Xem chi tiết</span><span class="btn__arrow" aria-hidden="true">→</span></a>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <!-- Thiết kế khác: 2 hàng ảnh chạy chéo, ngược chiều nhau -->
+      <div class="container">
+        <h3 class="sub-title reveal"><span lang="en">Other design work</span><span lang="vi">Thiết kế khác</span></h3>
+        <p class="section-note reveal">
+          <span lang="en">Posters, banners and covers for mini-games and brands, and rate cards for KOL/KOC Huỳnh Thuyên. Hover to pause, click to enlarge.</span>
+          <span lang="vi">Poster, banner, ảnh bìa cho mini-game và thương hiệu, cùng bảng giá cho KOL/KOC Huỳnh Thuyên. Rê chuột để dừng, bấm để phóng to.</span>
+        </p>
+      </div>
+      <div class="gx" aria-label="Other design work">
+        <div class="gx-row gx-row--a">
+          <ul class="gx-track"><li class="gx-set"><ul><li><button type="button" class="gx-item" data-full="./assets/img/projects/poster-minigame.webp"><img src="./assets/img/projects/poster-minigame-sm.webp" width="600" height="750" alt="Mini-game summer poster" loading="lazy" decoding="async"></button></li><li><button type="button" class="gx-item" data-full="./assets/img/projects/kol-rate-card.webp"><img src="./assets/img/projects/kol-rate-card-sm.webp" width="760" height="428" alt="KOL rate card design" loading="lazy" decoding="async"></button></li><li><button type="button" class="gx-item" data-full="./assets/img/projects/koc-profile.webp"><img src="./assets/img/projects/koc-profile-sm.webp" width="600" height="1184" alt="KOC profile design" loading="lazy" decoding="async"></button></li><li><button type="button" class="gx-item" data-full="./assets/img/projects/bigboy-sale.webp"><img src="./assets/img/projects/bigboy-sale-sm.webp" width="760" height="760" alt="BigBoy Sneaker sale banner page" loading="lazy" decoding="async"></button></li><li><button type="button" class="gx-item" data-full="./assets/img/projects/coffee-cover.webp"><img src="./assets/img/projects/coffee-cover-sm.webp" width="760" height="407" alt="Coffee app presentation board" loading="lazy" decoding="async"></button></li><li><button type="button" class="gx-item" data-full="./assets/img/projects/bigboy-logo.webp"><img src="./assets/img/projects/bigboy-logo-sm.webp" width="166" height="166" alt="BigBoy Sneaker logo" loading="lazy" decoding="async"></button></li><li><button type="button" class="gx-item" data-full="./assets/img/projects/bigboy-style.webp"><img src="./assets/img/projects/bigboy-style-sm.webp" width="760" height="620" alt="BigBoy Sneaker style guide" loading="lazy" decoding="async"></button></li><li><button type="button" class="gx-item" data-full="./assets/img/projects/poster-minigame.webp" tabindex="-1"><img src="./assets/img/projects/poster-minigame-sm.webp" width="600" height="750" alt="Mini-game summer poster" loading="lazy" decoding="async"></button></li><li><button type="button" class="gx-item" data-full="./assets/img/projects/kol-rate-card.webp" tabindex="-1"><img src="./assets/img/projects/kol-rate-card-sm.webp" width="760" height="428" alt="KOL rate card design" loading="lazy" decoding="async"></button></li><li><button type="button" class="gx-item" data-full="./assets/img/projects/koc-profile.webp" tabindex="-1"><img src="./assets/img/projects/koc-profile-sm.webp" width="600" height="1184" alt="KOC profile design" loading="lazy" decoding="async"></button></li><li><button type="button" class="gx-item" data-full="./assets/img/projects/bigboy-sale.webp" tabindex="-1"><img src="./assets/img/projects/bigboy-sale-sm.webp" width="760" height="760" alt="BigBoy Sneaker sale banner page" loading="lazy" decoding="async"></button></li><li><button type="button" class="gx-item" data-full="./assets/img/projects/coffee-cover.webp" tabindex="-1"><img src="./assets/img/projects/coffee-cover-sm.webp" width="760" height="407" alt="Coffee app presentation board" loading="lazy" decoding="async"></button></li><li><button type="button" class="gx-item" data-full="./assets/img/projects/bigboy-logo.webp" tabindex="-1"><img src="./assets/img/projects/bigboy-logo-sm.webp" width="166" height="166" alt="BigBoy Sneaker logo" loading="lazy" decoding="async"></button></li><li><button type="button" class="gx-item" data-full="./assets/img/projects/bigboy-style.webp" tabindex="-1"><img src="./assets/img/projects/bigboy-style-sm.webp" width="760" height="620" alt="BigBoy Sneaker style guide" loading="lazy" decoding="async"></button></li></ul></li><li class="gx-set" aria-hidden="true"><ul><li><button type="button" class="gx-item" data-full="./assets/img/projects/poster-minigame.webp" tabindex="-1"><img src="./assets/img/projects/poster-minigame-sm.webp" width="600" height="750" alt="Mini-game summer poster" loading="lazy" decoding="async"></button></li><li><button type="button" class="gx-item" data-full="./assets/img/projects/kol-rate-card.webp" tabindex="-1"><img src="./assets/img/projects/kol-rate-card-sm.webp" width="760" height="428" alt="KOL rate card design" loading="lazy" decoding="async"></button></li><li><button type="button" class="gx-item" data-full="./assets/img/projects/koc-profile.webp" tabindex="-1"><img src="./assets/img/projects/koc-profile-sm.webp" width="600" height="1184" alt="KOC profile design" loading="lazy" decoding="async"></button></li><li><button type="button" class="gx-item" data-full="./assets/img/projects/bigboy-sale.webp" tabindex="-1"><img src="./assets/img/projects/bigboy-sale-sm.webp" width="760" height="760" alt="BigBoy Sneaker sale banner page" loading="lazy" decoding="async"></button></li><li><button type="button" class="gx-item" data-full="./assets/img/projects/coffee-cover.webp" tabindex="-1"><img src="./assets/img/projects/coffee-cover-sm.webp" width="760" height="407" alt="Coffee app presentation board" loading="lazy" decoding="async"></button></li><li><button type="button" class="gx-item" data-full="./assets/img/projects/bigboy-logo.webp" tabindex="-1"><img src="./assets/img/projects/bigboy-logo-sm.webp" width="166" height="166" alt="BigBoy Sneaker logo" loading="lazy" decoding="async"></button></li><li><button type="button" class="gx-item" data-full="./assets/img/projects/bigboy-style.webp" tabindex="-1"><img src="./assets/img/projects/bigboy-style-sm.webp" width="760" height="620" alt="BigBoy Sneaker style guide" loading="lazy" decoding="async"></button></li><li><button type="button" class="gx-item" data-full="./assets/img/projects/poster-minigame.webp" tabindex="-1"><img src="./assets/img/projects/poster-minigame-sm.webp" width="600" height="750" alt="Mini-game summer poster" loading="lazy" decoding="async"></button></li><li><button type="button" class="gx-item" data-full="./assets/img/projects/kol-rate-card.webp" tabindex="-1"><img src="./assets/img/projects/kol-rate-card-sm.webp" width="760" height="428" alt="KOL rate card design" loading="lazy" decoding="async"></button></li><li><button type="button" class="gx-item" data-full="./assets/img/projects/koc-profile.webp" tabindex="-1"><img src="./assets/img/projects/koc-profile-sm.webp" width="600" height="1184" alt="KOC profile design" loading="lazy" decoding="async"></button></li><li><button type="button" class="gx-item" data-full="./assets/img/projects/bigboy-sale.webp" tabindex="-1"><img src="./assets/img/projects/bigboy-sale-sm.webp" width="760" height="760" alt="BigBoy Sneaker sale banner page" loading="lazy" decoding="async"></button></li><li><button type="button" class="gx-item" data-full="./assets/img/projects/coffee-cover.webp" tabindex="-1"><img src="./assets/img/projects/coffee-cover-sm.webp" width="760" height="407" alt="Coffee app presentation board" loading="lazy" decoding="async"></button></li><li><button type="button" class="gx-item" data-full="./assets/img/projects/bigboy-logo.webp" tabindex="-1"><img src="./assets/img/projects/bigboy-logo-sm.webp" width="166" height="166" alt="BigBoy Sneaker logo" loading="lazy" decoding="async"></button></li><li><button type="button" class="gx-item" data-full="./assets/img/projects/bigboy-style.webp" tabindex="-1"><img src="./assets/img/projects/bigboy-style-sm.webp" width="760" height="620" alt="BigBoy Sneaker style guide" loading="lazy" decoding="async"></button></li></ul></li></ul>
+        </div>
+        <div class="gx-row gx-row--b">
+          <ul class="gx-track"><li class="gx-set"><ul><li><button type="button" class="gx-item" data-full="./assets/img/projects/coffee-splash.webp"><img src="./assets/img/projects/coffee-splash-sm.webp" width="420" height="910" alt="Coffee app splash screen" loading="lazy" decoding="async"></button></li><li><button type="button" class="gx-item" data-full="./assets/img/projects/coffee-home.webp"><img src="./assets/img/projects/coffee-home-sm.webp" width="420" height="910" alt="Coffee app home screen" loading="lazy" decoding="async"></button></li><li><button type="button" class="gx-item" data-full="./assets/img/projects/coffee-menu.webp"><img src="./assets/img/projects/coffee-menu-sm.webp" width="420" height="910" alt="Coffee app menu screen" loading="lazy" decoding="async"></button></li><li><button type="button" class="gx-item" data-full="./assets/img/projects/coffee-signup.webp"><img src="./assets/img/projects/coffee-signup-sm.webp" width="420" height="894" alt="Coffee app sign-up screen" loading="lazy" decoding="async"></button></li><li><button type="button" class="gx-item" data-full="./assets/img/projects/coffee-profile.webp"><img src="./assets/img/projects/coffee-profile-sm.webp" width="375" height="812" alt="Coffee app profile screen" loading="lazy" decoding="async"></button></li><li><button type="button" class="gx-item" data-full="./assets/img/projects/coffee-delivery.webp"><img src="./assets/img/projects/coffee-delivery-sm.webp" width="420" height="869" alt="Coffee app delivery tracking screen" loading="lazy" decoding="async"></button></li><li><button type="button" class="gx-item" data-full="./assets/img/projects/bigboy-home.webp"><img src="./assets/img/projects/bigboy-home-sm.webp" width="760" height="760" alt="BigBoy Sneaker home page" loading="lazy" decoding="async"></button></li><li><button type="button" class="gx-item" data-full="./assets/img/projects/coffee-qr.webp"><img src="./assets/img/projects/coffee-qr-sm.webp" width="420" height="910" alt="Coffee app QR screen" loading="lazy" decoding="async"></button></li><li><button type="button" class="gx-item" data-full="./assets/img/projects/coffee-splash.webp" tabindex="-1"><img src="./assets/img/projects/coffee-splash-sm.webp" width="420" height="910" alt="Coffee app splash screen" loading="lazy" decoding="async"></button></li><li><button type="button" class="gx-item" data-full="./assets/img/projects/coffee-home.webp" tabindex="-1"><img src="./assets/img/projects/coffee-home-sm.webp" width="420" height="910" alt="Coffee app home screen" loading="lazy" decoding="async"></button></li><li><button type="button" class="gx-item" data-full="./assets/img/projects/coffee-menu.webp" tabindex="-1"><img src="./assets/img/projects/coffee-menu-sm.webp" width="420" height="910" alt="Coffee app menu screen" loading="lazy" decoding="async"></button></li><li><button type="button" class="gx-item" data-full="./assets/img/projects/coffee-signup.webp" tabindex="-1"><img src="./assets/img/projects/coffee-signup-sm.webp" width="420" height="894" alt="Coffee app sign-up screen" loading="lazy" decoding="async"></button></li><li><button type="button" class="gx-item" data-full="./assets/img/projects/coffee-profile.webp" tabindex="-1"><img src="./assets/img/projects/coffee-profile-sm.webp" width="375" height="812" alt="Coffee app profile screen" loading="lazy" decoding="async"></button></li><li><button type="button" class="gx-item" data-full="./assets/img/projects/coffee-delivery.webp" tabindex="-1"><img src="./assets/img/projects/coffee-delivery-sm.webp" width="420" height="869" alt="Coffee app delivery tracking screen" loading="lazy" decoding="async"></button></li><li><button type="button" class="gx-item" data-full="./assets/img/projects/bigboy-home.webp" tabindex="-1"><img src="./assets/img/projects/bigboy-home-sm.webp" width="760" height="760" alt="BigBoy Sneaker home page" loading="lazy" decoding="async"></button></li><li><button type="button" class="gx-item" data-full="./assets/img/projects/coffee-qr.webp" tabindex="-1"><img src="./assets/img/projects/coffee-qr-sm.webp" width="420" height="910" alt="Coffee app QR screen" loading="lazy" decoding="async"></button></li></ul></li><li class="gx-set" aria-hidden="true"><ul><li><button type="button" class="gx-item" data-full="./assets/img/projects/coffee-splash.webp" tabindex="-1"><img src="./assets/img/projects/coffee-splash-sm.webp" width="420" height="910" alt="Coffee app splash screen" loading="lazy" decoding="async"></button></li><li><button type="button" class="gx-item" data-full="./assets/img/projects/coffee-home.webp" tabindex="-1"><img src="./assets/img/projects/coffee-home-sm.webp" width="420" height="910" alt="Coffee app home screen" loading="lazy" decoding="async"></button></li><li><button type="button" class="gx-item" data-full="./assets/img/projects/coffee-menu.webp" tabindex="-1"><img src="./assets/img/projects/coffee-menu-sm.webp" width="420" height="910" alt="Coffee app menu screen" loading="lazy" decoding="async"></button></li><li><button type="button" class="gx-item" data-full="./assets/img/projects/coffee-signup.webp" tabindex="-1"><img src="./assets/img/projects/coffee-signup-sm.webp" width="420" height="894" alt="Coffee app sign-up screen" loading="lazy" decoding="async"></button></li><li><button type="button" class="gx-item" data-full="./assets/img/projects/coffee-profile.webp" tabindex="-1"><img src="./assets/img/projects/coffee-profile-sm.webp" width="375" height="812" alt="Coffee app profile screen" loading="lazy" decoding="async"></button></li><li><button type="button" class="gx-item" data-full="./assets/img/projects/coffee-delivery.webp" tabindex="-1"><img src="./assets/img/projects/coffee-delivery-sm.webp" width="420" height="869" alt="Coffee app delivery tracking screen" loading="lazy" decoding="async"></button></li><li><button type="button" class="gx-item" data-full="./assets/img/projects/bigboy-home.webp" tabindex="-1"><img src="./assets/img/projects/bigboy-home-sm.webp" width="760" height="760" alt="BigBoy Sneaker home page" loading="lazy" decoding="async"></button></li><li><button type="button" class="gx-item" data-full="./assets/img/projects/coffee-qr.webp" tabindex="-1"><img src="./assets/img/projects/coffee-qr-sm.webp" width="420" height="910" alt="Coffee app QR screen" loading="lazy" decoding="async"></button></li><li><button type="button" class="gx-item" data-full="./assets/img/projects/coffee-splash.webp" tabindex="-1"><img src="./assets/img/projects/coffee-splash-sm.webp" width="420" height="910" alt="Coffee app splash screen" loading="lazy" decoding="async"></button></li><li><button type="button" class="gx-item" data-full="./assets/img/projects/coffee-home.webp" tabindex="-1"><img src="./assets/img/projects/coffee-home-sm.webp" width="420" height="910" alt="Coffee app home screen" loading="lazy" decoding="async"></button></li><li><button type="button" class="gx-item" data-full="./assets/img/projects/coffee-menu.webp" tabindex="-1"><img src="./assets/img/projects/coffee-menu-sm.webp" width="420" height="910" alt="Coffee app menu screen" loading="lazy" decoding="async"></button></li><li><button type="button" class="gx-item" data-full="./assets/img/projects/coffee-signup.webp" tabindex="-1"><img src="./assets/img/projects/coffee-signup-sm.webp" width="420" height="894" alt="Coffee app sign-up screen" loading="lazy" decoding="async"></button></li><li><button type="button" class="gx-item" data-full="./assets/img/projects/coffee-profile.webp" tabindex="-1"><img src="./assets/img/projects/coffee-profile-sm.webp" width="375" height="812" alt="Coffee app profile screen" loading="lazy" decoding="async"></button></li><li><button type="button" class="gx-item" data-full="./assets/img/projects/coffee-delivery.webp" tabindex="-1"><img src="./assets/img/projects/coffee-delivery-sm.webp" width="420" height="869" alt="Coffee app delivery tracking screen" loading="lazy" decoding="async"></button></li><li><button type="button" class="gx-item" data-full="./assets/img/projects/bigboy-home.webp" tabindex="-1"><img src="./assets/img/projects/bigboy-home-sm.webp" width="760" height="760" alt="BigBoy Sneaker home page" loading="lazy" decoding="async"></button></li><li><button type="button" class="gx-item" data-full="./assets/img/projects/coffee-qr.webp" tabindex="-1"><img src="./assets/img/projects/coffee-qr-sm.webp" width="420" height="910" alt="Coffee app QR screen" loading="lazy" decoding="async"></button></li></ul></li></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SKILLS ============ -->
+    <section class="skills section" id="skills" aria-labelledby="skills-title">
+      <div class="container">
+        <p class="eyebrow mono reveal"><span class="eyebrow__num">04</span> — <span lang="en">Skills</span><span lang="vi">Kỹ năng</span></p>
+        <h2 class="section-title reveal" id="skills-title"><span lang="en">Toolbox</span><span lang="vi">Bộ công cụ</span></h2>
+      </div>
+
+      <div class="skill-marquee" aria-hidden="true">
+        <div class="marquee__track"><span>Functional · Regression · Integration · Compatibility · API Testing with Postman · Test Case Design · Requirement Analysis · </span><span>Functional · Regression · Integration · Compatibility · API Testing with Postman · Test Case Design · Requirement Analysis · </span></div>
+      </div>
+      <div class="skill-marquee skill-marquee--rev" aria-hidden="true">
+        <div class="marquee__track"><span>Jira · Postman · Excel · Google Sheets · SQL · Figma · Photoshop · Illustrator · WordPress · </span><span>Jira · Postman · Excel · Google Sheets · SQL · Figma · Photoshop · Illustrator · WordPress · </span></div>
+      </div>
+
+      <div class="container skills__grid">
+        <div class="skill-box reveal">
+          <h3 class="mono label">Testing</h3>
+          <ul class="tags"><li>Functional</li><li>Regression</li><li>Integration</li><li>Non-functional</li><li>Compatibility</li><li>API testing (Postman)</li><li>Test case design</li><li>Requirement analysis</li></ul>
+        </div>
+        <div class="skill-box reveal">
+          <h3 class="mono label"><span lang="en">Soft skills</span><span lang="vi">Kỹ năng mềm</span></h3>
+          <ul class="tags" lang="en"><li>Discipline</li><li>Communication</li><li>Strong ownership</li><li>Attention to detail</li><li>Continuous learning</li></ul>
+          <ul class="tags" lang="vi"><li>Kỷ luật</li><li>Giao tiếp tốt</li><li>Trách nhiệm cao</li><li>Tỉ mỉ</li><li>Luôn học hỏi</li></ul>
+        </div>
+        <div class="skill-box reveal">
+          <h3 class="mono label"><span lang="en">Learning &amp; language</span><span lang="vi">Đang học và ngoại ngữ</span></h3>
+          <ul class="tags">
+            <li><span lang="en">Automation testing</span><span lang="vi">Kiểm thử tự động</span></li>
+            <li><span lang="en">English — reading &amp; technical documents</span><span lang="vi">Tiếng Anh — đọc hiểu tài liệu</span></li>
+          </ul>
+        </div>
+        <div class="skill-box skill-box--tools reveal">
+          <h3 class="mono label"><span lang="en">Tools</span><span lang="vi">Công cụ</span></h3>
+          <ul class="tools">
+            <li><img src="./assets/img/tools/jira.svg" alt="" width="40" height="40" loading="lazy" decoding="async"><span class="tool__name">Jira</span></li>
+            <li><img src="./assets/img/tools/postman.webp" alt="" width="40" height="40" loading="lazy" decoding="async"><span class="tool__name">Postman<small lang="en">API testing</small><small lang="vi">Kiểm thử API</small></span></li>
+            <li><img src="./assets/img/tools/googlesheets.svg" alt="" width="40" height="40" loading="lazy" decoding="async"><span class="tool__name">Google Sheets<small>+ Excel</small></span></li>
+            <li><img src="./assets/img/tools/sql.svg" alt="" width="40" height="40" loading="lazy" decoding="async"><span class="tool__name">SQL<small lang="en">Data checks</small><small lang="vi">Kiểm tra dữ liệu</small></span></li>
+            <li><img src="./assets/img/tools/figma.webp" alt="" width="40" height="40" loading="lazy" decoding="async"><span class="tool__name">Figma<small lang="en">UI review</small><small lang="vi">Đối chiếu UI</small></span></li>
+            <li><img src="./assets/img/tools/photoshop.webp" alt="" width="40" height="40" loading="lazy" decoding="async"><span class="tool__name">Photoshop</span></li>
+            <li><img src="./assets/img/tools/illustrator.webp" alt="" width="40" height="40" loading="lazy" decoding="async"><span class="tool__name">Illustrator</span></li>
+            <li><img src="./assets/img/tools/wordpress.webp" alt="" width="40" height="40" loading="lazy" decoding="async"><span class="tool__name">WordPress<small>CMS</small></span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EDUCATION ============ -->
+    <section class="education section container" id="education" aria-labelledby="edu-title">
+      <p class="eyebrow mono reveal"><span class="eyebrow__num">05</span> — <span lang="en">Education</span><span lang="vi">Học vấn</span></p>
+      <h2 class="section-title reveal" id="edu-title"><span lang="en">Education &amp; training</span><span lang="vi">Học vấn và đào tạo</span></h2>
+      <div class="edu__grid">
+        <article class="edu-card reveal">
+          <span class="logo-badge logo-badge--lg"><img src="./assets/img/logos/vanlang.webp" alt="Van Lang University logo" width="72" height="72" onerror="this.parentNode.classList.add('no-img');this.remove()"><span class="logo-badge__mono">VLU</span></span>
+          <div>
+            <p class="mono edu-card__year">2019 — 2023</p>
+            <h3>Van Lang University</h3>
+            <p lang="en">Bachelor of Business Administration</p>
+            <p lang="vi">Cử nhân Quản trị kinh doanh</p>
+            <p class="edu-card__major" lang="en">Major: Management Information Systems</p>
+            <p class="edu-card__major" lang="vi">Chuyên ngành: Hệ thống thông tin quản lý</p>
+          </div>
+        </article>
+        <article class="edu-card reveal">
+          <span class="logo-badge logo-badge--lg logo-badge--icon" aria-hidden="true">
+            <svg viewBox="0 0 48 48" width="40" height="40"><defs><linearGradient id="pmg" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#6D5BFF"/><stop offset="1" stop-color="#FF8A5B"/></linearGradient></defs><rect x="6" y="9" width="36" height="31" rx="5" fill="none" stroke="url(#pmg)" stroke-width="3"/><path d="M6 17h36M16 5v8M32 5v8" stroke="url(#pmg)" stroke-width="3" stroke-linecap="round"/><path d="M13 25h10M13 31h16" stroke="#141418" stroke-width="3" stroke-linecap="round"/><circle cx="34" cy="28" r="3.5" fill="#6D5BFF"/></svg>
+          </span>
+          <div>
+            <p class="mono edu-card__year">Cánh Cam Agency</p>
+            <h3>Project Management</h3>
+            <p lang="en">Completed a training course on project coordination, process control and planning.</p>
+            <p lang="vi">Đã hoàn thành khoá đào tạo về điều phối dự án, kiểm soát quy trình và lập kế hoạch.</p>
+          </div>
+        </article>
+      </div>
+      <h3 class="sub-title reveal"><span lang="en">Certificates</span><span lang="vi">Chứng chỉ</span></h3>
+      <div class="edu__grid">
+        <article class="edu-card cert-card reveal">
+          <button type="button" class="zoom cert-card__thumb" data-full="./assets/img/certs/sql-sololearn.webp" aria-label="View SQL certificate"><img src="./assets/img/certs/sql-sololearn-sm.webp" width="560" height="396" alt="Sololearn SQL course certificate" loading="lazy" decoding="async"></button>
+          <div>
+            <p class="mono edu-card__year">Sololearn · 05/2021</p>
+            <h3>SQL</h3>
+            <p lang="en">Course certificate for SQL, covering both theory and hands-on practice.</p>
+            <p lang="vi">Chứng chỉ hoàn thành khoá SQL, gồm cả lý thuyết và thực hành.</p>
+            <p class="mono cert-card__id">ID CT-BPVQ1QMJ</p>
+          </div>
+        </article>
+        <article class="edu-card cert-card reveal">
+          <button type="button" class="zoom cert-card__thumb" data-full="./assets/img/certs/linkedin-networking.webp" aria-label="View Digital Networking Strategies certificate"><img src="./assets/img/certs/linkedin-networking-sm.webp" width="560" height="433" alt="LinkedIn Learning Digital Networking Strategies certificate" loading="lazy" decoding="async"></button>
+          <div>
+            <p class="mono edu-card__year">LinkedIn Learning · 11/2025</p>
+            <h3>Digital Networking Strategies</h3>
+            <p lang="en">Completed course on building and growing a professional network online.</p>
+            <p lang="vi">Hoàn thành khoá học về xây dựng và mở rộng mạng lưới quan hệ nghề nghiệp trực tuyến.</p>
+            <p class="mono cert-card__id">Professional Networking</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Testimonial: ẩn cho đến khi có nguyên văn lời nhận xét của Gia Hy (xem CONTENT.md mục 7). -->
+
+    <!-- ============ CONTACT ============ -->
+    <section class="contact dark-zone" id="contact" aria-labelledby="contact-title">
+      <div class="container section">
+        <p class="eyebrow mono reveal"><span class="eyebrow__num">06</span> — <span lang="en">Contact</span><span lang="vi">Liên hệ</span></p>
+        <h2 class="contact__title reveal" id="contact-title">
+          <span lang="en">Let's build something bug-free together.</span>
+          <span lang="vi">Cùng nhau tạo nên sản phẩm không lỗi.</span>
+        </h2>
+        <div class="btn-row reveal">
+          <a class="btn btn--glow" href="mailto:hoangthien792016@gmail.com">hoangthien792016@gmail.com<span class="btn__arrow" aria-hidden="true">↗</span></a>
+          <a class="btn btn--outline btn--light" href="tel:+84394546790">0394 546 790<span class="btn__arrow" aria-hidden="true">↗</span></a>
+        </div>
+        <ul class="socials reveal">
+          <li><a href="https://www.linkedin.com/in/hoang-thien/" target="_blank" rel="noopener" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4v11H3v-11zm6.5 0h3.8v1.5h.06c.53-1 1.83-2.06 3.77-2.06 4.03 0 4.77 2.65 4.77 6.1v5.46h-4v-4.84c0-1.16-.02-2.64-1.61-2.64-1.61 0-1.86 1.26-1.86 2.56v4.92h-4v-11z"/></svg>
+            <span>LinkedIn</span></a></li>
+          <li><a href="https://www.facebook.com/hoangthien2017" target="_blank" rel="noopener" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M13.5 21v-7.5h2.53l.38-2.94H13.5V8.69c0-.85.24-1.43 1.46-1.43h1.55V4.63A20.6 20.6 0 0 0 14.25 4.5c-2.24 0-3.77 1.37-3.77 3.88v2.18H7.95v2.94h2.53V21h3.02z"/></svg>
+            <span>Facebook</span></a></li>
+          <li><a href="https://www.instagram.com/hoangthien_01/" target="_blank" rel="noopener" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M12 7.3a4.7 4.7 0 1 0 0 9.4 4.7 4.7 0 0 0 0-9.4zm0 7.75a3.05 3.05 0 1 1 0-6.1 3.05 3.05 0 0 1 0 6.1zM17.95 7.1a1.1 1.1 0 1 1-2.2 0 1.1 1.1 0 0 1 2.2 0zM21 8.2c-.07-1.44-.4-2.72-1.45-3.76C18.5 3.4 17.23 3.07 15.8 3 14.32 2.92 9.68 2.92 8.2 3c-1.44.07-2.71.4-3.76 1.44S3.07 6.76 3 8.2c-.08 1.48-.08 6.12 0 7.6.07 1.44.4 2.72 1.44 3.76S6.76 20.93 8.2 21c1.48.08 6.12.08 7.6 0 1.44-.07 2.72-.4 3.76-1.44 1.04-1.04 1.37-2.32 1.44-3.76.08-1.48.08-6.12 0-7.6z"/></svg>
+            <span>Instagram</span></a></li>
+        </ul>
+      </div>
+      <footer class="footer container">
+        <p>© 2026 Cao Hoàng Thiện · <span lang="en">Designed &amp; tested with care</span><span lang="vi">Thiết kế và kiểm thử tỉ mỉ</span></p>
+        <a class="footer__top" href="#top"><span lang="en">Back to top</span><span lang="vi">Lên đầu trang</span> ↑</a>
+      </footer>
+    </section>
+  </main>
+
+  <dialog class="lightbox" aria-label="Image preview">
+    <button class="lightbox__close" type="button" aria-label="Close">×</button>
+    <img src="" alt="">
+  </dialog>
+
+  <div class="cursor" aria-hidden="true"><span class="cursor__dot"></span><span class="cursor__ring"></span></div>
+
+  <script src="./js/main.js" defer></script>
+</body>
+</html>
