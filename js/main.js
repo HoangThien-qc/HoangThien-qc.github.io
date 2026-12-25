@@ -68,6 +68,21 @@
     }
   }
   function words(el) { return (el.textContent || '').trim().split(/\s+/).filter(isWord).length; }
+  // có dòng nào (trừ dòng cuối) ngắn hơn 45% bề ngang đoạn văn không
+  function shortLine(el) {
+    var rg = document.createRange(); rg.selectNodeContents(el);
+    var rows = [];
+    Array.prototype.forEach.call(rg.getClientRects(), function (q) {
+      if (q.width < 1) return;
+      var row = rows.find(function (x) { return Math.abs(x.top - q.top) < q.height / 2; });
+      if (row) { row.l = Math.min(row.l, q.left); row.r = Math.max(row.r, q.right); }
+      else rows.push({ top: q.top, l: q.left, r: q.right });
+    });
+    if (rows.length < 2) return false;
+    rows.sort(function (x, y) { return x.top - y.top; });
+    var w = el.clientWidth || 1;
+    return rows.slice(0, -1).some(function (x) { return (x.r - x.l) / w < .45; });
+  }
   var GLUE_SEL = 'main p, main li, .menu p';
   function fixOrphans() {
     $$(GLUE_SEL).forEach(function (el) {
@@ -79,9 +94,11 @@
       var t = el.querySelector(':scope > [lang="' + root.lang + '"]') || el;
       var wc = words(t);
       if (wc < 3) return;                       // 1–2 chữ thì không cần xử lý
-      el.style.textWrap = '';
+      el.style.textWrap = 'balance';
+      // dồn 5 chữ cuối xuống cùng dòng; nếu làm dòng phía trên bị hụt (dưới 45% bề ngang) thì dồn ít chữ hơn
       var n = Math.min(5, wc);
       glue(t, n);
+      while (n > 3 && shortLine(el)) { unglue(el); n--; glue(t, n); }
       var host = el.parentElement;
       while (host && getComputedStyle(host).display === 'contents') host = host.parentElement;
       var box = host.getBoundingClientRect(), r = el.getBoundingClientRect();
@@ -111,6 +128,16 @@
   }
   menuBtn.addEventListener('click', function () { toggleMenu(!menu.classList.contains('is-open')); });
   $$('a', menu).forEach(function (a) { a.addEventListener('click', function () { toggleMenu(false); }); });
+  // Bấm nút "Let's talk" hay logo khi menu đang mở thì đóng menu rồi mới đi tới chỗ cần tới
+  $$('.topbar a').forEach(function (a) { a.addEventListener('click', function () { if (menu.classList.contains('is-open')) toggleMenu(false); }); });
+  // Giữ phím Tab trong menu khi menu mở
+  document.addEventListener('keydown', function (e) {
+    if (e.key !== 'Tab' || !menu.classList.contains('is-open')) return;
+    var items = [menuBtn].concat($$('a', menu)), i = items.indexOf(document.activeElement);
+    e.preventDefault();
+    var next = e.shiftKey ? (i <= 0 ? items.length - 1 : i - 1) : (i + 1) % items.length;
+    items[next].focus();
+  });
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && menu.classList.contains('is-open')) { toggleMenu(false); menuBtn.focus(); } });
 
   /* ---------- Hiện dần khi cuộn + số chạy ---------- */
@@ -195,17 +222,28 @@
   }
 
   /* ---------- Lightbox ---------- */
-  var lb = $('.lightbox'), lbImg = $('img', lb);
+  var lb = $('.lightbox'), lbImg = $('img', lb), lbScroll = $('.lightbox__scroll', lb);
   function bindLightbox(b) {
     b.addEventListener('click', function () {
       var img = $('img', b);
-      lbImg.src = b.dataset.full; lbImg.alt = img.alt;
-      if (lb.showModal) lb.showModal(); else window.open(b.dataset.full, '_blank', 'noopener');
+      lb.classList.remove('is-pan');
+      lb.classList.add('is-loading');
+      lbImg.removeAttribute('src');                 // xoá ảnh cũ để không hiện nhầm khi mạng chậm
+      lbImg.alt = img.alt;
+      lbImg.onload = function () {
+        lb.classList.remove('is-loading');
+        // ảnh ngang (bảng test case) trên màn hình hẹp: mở to và cho vuốt ngang
+        if (innerWidth < 900 && lbImg.naturalWidth > lbImg.naturalHeight * 1.15) { lb.classList.add('is-pan'); lbScroll.scrollLeft = 0; }
+      };
+      lbImg.src = b.dataset.full;
+      if (lb.showModal) { lb.showModal(); root.classList.add('lb-open'); }
+      else window.open(b.dataset.full, '_blank', 'noopener');
     });
   }
   $$('.gx-item, .zoom').forEach(bindLightbox);
   $('.lightbox__close').addEventListener('click', function () { lb.close(); });
-  lb.addEventListener('click', function (e) { if (e.target === lb) lb.close(); });
+  lb.addEventListener('close', function () { root.classList.remove('lb-open'); lb.classList.remove('is-loading', 'is-pan'); });
+  lb.addEventListener('click', function (e) { if (e.target === lb || e.target === lbScroll) lb.close(); });
 
   /* ================= Chỉ chế độ đầy đủ (PC) ================= */
   if (LITE) return;
